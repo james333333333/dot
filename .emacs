@@ -15,6 +15,7 @@
 
 (setq-default indent-tabs-mode nil
               dired-dwim-target t
+              dired-clean-up-buffers-too t
               fill-column 79)
 
 (fido-mode)
