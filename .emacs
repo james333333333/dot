@@ -62,4 +62,4 @@
   (LaTeX-mode . LaTeX-math-mode)
   :custom
   (preview-scale-function 2.0)
-  (TeX-view-program-selection ((output-pdf "Zathura"))))
+  (TeX-view-program-selection '((output-pdf "Zathura"))))
