@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (setq custom-file "~/.emacs.d/custom.el")
 (when (file-exists-p custom-file)
   (load custom-file))
@@ -13,9 +15,9 @@
       make-backup-files nil
       create-lockfiles nil)
 
-(setq-default indent-tabs-mode nil
-              dired-dwim-target t
+(setq-default dired-dwim-target t
               dired-clean-up-buffers-too t
+              indent-tabs-mode nil
               fill-column 79)
 
 (fido-mode)
@@ -33,7 +35,7 @@
 (global-set-key (kbd "C-,") (lambda () (interactive) (delete-indentation -1)))
 (global-set-key (kbd "C-.") 'duplicate-line)
 
-(add-to-list 'default-frame-alist '(font . "Menlo-15"))
+(add-to-list 'default-frame-alist '(font . "monospace-12"))
 
 (load-theme 'modus-vivendi)
 
@@ -60,4 +62,4 @@
   (LaTeX-mode . LaTeX-math-mode)
   :custom
   (preview-scale-function 2.0)
-  (TeX-view-program-selection '((output-pdf "open"))))
+  (TeX-view-program-selection ((output-pdf "Zathura"))))
