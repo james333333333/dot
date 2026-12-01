@@ -23,7 +23,6 @@
 (fido-mode)
 (delete-selection-mode)
 (column-number-mode)
-(display-time)
 (tool-bar-mode -1)
 (menu-bar-mode -1)
 (scroll-bar-mode -1)
@@ -31,13 +30,12 @@
 (put 'upcase-region 'disabled nil)
 (put 'downcase-region 'disabled nil)
 
-(global-set-key (kbd "C-x C-o") 'ff-find-other-file)
 (global-set-key (kbd "C-,") (lambda () (interactive) (delete-indentation -1)))
 (global-set-key (kbd "C-.") 'duplicate-line)
 
 (add-to-list 'default-frame-alist '(font . "monospace-12"))
 
-(load-theme 'modus-vivendi)
+(load-theme 'wombat)
 
 (use-package magit
   :ensure t)
