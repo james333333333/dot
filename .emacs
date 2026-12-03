@@ -1,5 +1,7 @@
 ;; -*- lexical-binding: t; -*-
 
+(setenv "MACOSX_DEPLOYMENT_TARGET" "27.0")
+
 (setq custom-file "~/.emacs.d/custom.el")
 (when (file-exists-p custom-file)
   (load custom-file))
@@ -37,16 +39,11 @@
 
 (load-theme 'wombat)
 
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+
 (use-package magit
   :ensure t)
-
-(use-package wgrep
-  :ensure t)
-
-(use-package yasnippet
-  :ensure t
-  :config
-  (yas-global-mode))
 
 (use-package multiple-cursors
   :ensure t
