@@ -19,12 +19,14 @@
 
 (setq-default dired-dwim-target t
               dired-clean-up-buffers-too t
+              tab-width 2
               indent-tabs-mode nil
               fill-column 79)
 
 (fido-mode)
 (delete-selection-mode)
 (column-number-mode)
+(global-so-long-mode)
 (tool-bar-mode -1)
 (menu-bar-mode -1)
 (scroll-bar-mode -1)
