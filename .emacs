@@ -39,7 +39,7 @@
 
 (add-to-list 'default-frame-alist '(font . "monospace-12"))
 
-(load-theme 'wombat)
+(load-theme 'modus-vivendi)
 
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
