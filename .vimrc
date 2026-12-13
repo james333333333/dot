@@ -7,6 +7,7 @@ set cinoptions=:0
 set ignorecase
 set smartcase
 set incsearch
+set nowrap
 
 syntax on
 filetype indent on
